@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Praktikum Minggu 3 - Firman Bayu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="navbar__logo">
+            <span class="logo-icon">&#9670;</span>
+            <span class="logo-text">DevStudio</span>
+        </div>
+        <ul class="navbar__links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="navbar__cta">
+            <a href="mailto:emailanda@gmail.com" class="btn-primary">Hire Me</a>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="hero__content">
+            <img src="foto.jpeg" alt="Foto Profil" class="hero__image">
+            <span class="hero__badge">Available for Work</span>
+            <h1 class="hero__title"> 
+                Hi, saya <span class="highlight">Firman Bayu Ahmadinejad</span><br> 
+                Web Developer 
+            </h1>
+            <p class="hero__desc"> 
+                Saya membangun website yang cepat, responsif, dan tampak profesional. 
+            </p>
+            <div class="hero__actions">
+                <a href="#about" class="btn-primary">Lihat Keahlian</a>
+                <a href="#contact" class="btn-outline">Hubungi Saya</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="skills" id="about">
+        <div class="container">
+            <h2 class="section-title">Keahlian Saya</h2>
+            <p class="section-subtitle">Teknologi yang saya kuasai</p>
+            
+            <div class="skills__grid">
+                <div class="skill-card">
+                    <div class="skill-card__icon">&#128195;</div>
+                    <h3>HTML5</h3>
+                    <p>Semantic markup, aksesibilitas, dan struktur dokumen yang baik.</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-card__icon">&#127912;</div>
+                    <h3>CSS3</h3>
+                    <p>Flexbox, Grid, animasi, dan responsive design untuk semua layar.</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-card__icon">&#9889;</div>
+                    <h3>JavaScript</h3>
+                    <p>DOM manipulation, Fetch API, dan logika interaktif modern.</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-card__icon">&#128279;</div>
+                    <h3>Git & GitHub</h3>
+                    <p>Version control, branching, dan kolaborasi tim secara profesional.</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-card__icon">&#9881;</div>
+                    <h3>React</h3>
+                    <p>Component-based development dengan hooks dan state management.</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-card__icon">&#128640;</div>
+                    <h3>Performance</h3>
+                    <p>Optimasi loading, image compression, dan Core Web Vitals.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer__inner">
+                <span class="footer__brand">&#9670; DevStudio</span>
+                <p class="footer__copy">
+                    &copy; 2025 Firman Bayu. Dibuat dengan HTML & CSS murni.
+                </p>
+                <div class="footer__links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="https://github.com/usernameanda" target="_blank">GitHub</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="navbar__cta">
+    <a href="mailto:firmanbayu2637@gmail.com" class="btn-primary">Hire Me</a>
+</div>
+
+<section class="contact-section" id="contact">
+    <div class="container">
+        <h2 class="section-title">Kirim Pesan</h2>
+        <p class="section-subtitle"><strong>firmanbayu2637@gmail.com</strong></p>
+        
+        <div class="contact-container">
+            <form action="https://formspree.io/f/firmanbayu2637@gmail.com" method="POST" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Nama Lengkap</label>
+                    <input type="text" id="name" name="name" placeholder="Masukkan nama Anda" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Alamat Email</label>
+                    <input type="email" id="email" name="email" placeholder="nama@email.com" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Pesan</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Tuliskan pesan Anda di sini..." required></textarea>
+                </div>
+                
+                <button type="submit" class="btn-primary btn-block">Kirim Pesan Sekarang</button>
+            </form>
+
+            <div style="text-align: center; margin-top: 20px;">
+                <p style="color: #aaa; font-size: 0.9rem; margin-bottom: 10px;">Atau chat melalui:</p>
+                <a href="https://wa.me/6281352518913" target="_blank" class="btn-whatsapp">
+                    <span>&#128172;</span> Chat via WhatsApp
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+</body>
+</html>

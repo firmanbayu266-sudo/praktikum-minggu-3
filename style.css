@@ -1,0 +1,274 @@
+/* RESET & BASE */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #eeeeee;
+    background-color: #161515;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 80px 24px;
+}
+
+/* ── NAVBAR ─────────────────────────────────── */
+.navbar {
+    background-color: #1a1a2e;
+    padding: 0 32px;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar__logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #ffffff;
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+
+.logo-icon {
+    color: #6c63ff;
+    font-size: 1.5rem;
+}
+
+.navbar__links {
+    display: flex;
+    gap: 32px;
+    list-style: none;
+}
+
+.navbar__links a {
+    color: #cccccc;
+    font-size: 0.95rem;
+    transition: color 0.2s;
+}
+
+.navbar__links a:hover {
+    color: #ffffff;
+}
+
+/* ── BUTTONS ────────────────────────────────── */
+.btn-primary {
+    background-color: #6c63ff;
+    color: #ffffff;
+    padding: 10px 24px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: 0.3s;
+    display: inline-block;
+}
+
+.btn-primary:hover {
+    background-color: #574fd6;
+    transform: translateY(-2px);
+}
+
+.btn-outline {
+    border: 1px solid #6c63ff;
+    color: #6c63ff;
+    padding: 10px 24px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: 0.3s;
+    display: inline-block;
+    margin-left: 10px;
+}
+
+.btn-outline:hover {
+    background-color: #6c63ff;
+    color: white;
+}
+
+/* ── HERO ───────────────────────────────────── */
+.hero {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero__image {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 0 auto 24px;
+    border: 4px solid #6c63ff;
+}
+
+.hero__badge {
+    display: inline-block;
+    background-color: rgba(108, 99, 255, 0.1);
+    color: #a29bfe;
+    border: 1px solid #6c63ff;
+    padding: 6px 16px;
+    border-radius: 99px;
+    font-size: 0.8rem;
+    margin-bottom: 24px;
+}
+
+.highlight {
+    color: #6c63ff;
+}
+
+.hero__title {
+    font-size: 2.5rem;
+    margin-bottom: 16px;
+}
+
+.hero__desc {
+    color: #aaaaaa;
+    margin-bottom: 32px;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* ── SKILLS ─────────────────────────────────── */
+.section-title {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.section-subtitle {
+    text-align: center;
+    color: #aaaaaa;
+    margin-bottom: 48px;
+}
+
+.skills__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.skill-card {
+    background-color: #6c63ff;
+    padding: 32px;
+    border-radius: 12px;
+    border: 1px solid #333;
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-8px);
+    border-color: #6c63ff;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+.skill-card__icon {
+    font-size: 2.5rem;
+    margin-bottom: 16px;
+}
+
+/* ── FOOTER ─────────────────────────────────── */
+.footer {
+    background-color: #1a1a2e;
+    padding: 40px 0;
+    margin-top: 60px;
+}
+
+.footer__inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.footer__links {
+    display: flex;
+    gap: 20px;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .skills__grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 767px) {
+    .navbar__links { display: none; } /* Sembunyikan menu di HP demi kerapihan sederhana */
+    .skills__grid { grid-template-columns: 1fr; }
+    .hero__title { font-size: 1.8rem; }
+    .footer__inner { flex-direction: column; text-align: center; }
+}
+/* ── CONTACT FORM STYLING ────────────────── */
+.contact-section {
+    background-color: #1a1a1a; /* Sedikit berbeda dari bg utama agar kontras */
+}
+
+.contact-container {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: #1f1f1f;
+    padding: 40px;
+    border-radius: 12px;
+    border: 1px solid #333;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #ffffff;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.btn-whatsapp {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background-color: #25d366; /* Warna khas WhatsApp */
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-whatsapp:hover {
+    background-color: #128c7e;
+    transform: scale(1.05);
+}
+
+.contact-container strong {
+    color: #6c63ff;
+}
